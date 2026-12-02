@@ -6,10 +6,10 @@
 # catalog-version 1.07
 Name:		texlive-mathalfa
 Version:	1.10
-Release:	3
+Release:	4
 Summary:	General package for loading maths alphabets in LaTeX
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/macros/latex/contrib/mathalfa
+URL:		https://ctan.org/pkg/mathalfa
 License:	LPPL1.3
 Source0:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/mathalfa.tar.xz
 Source1:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/mathalfa.doc.tar.xz
